@@ -1,0 +1,26 @@
+body {
+    background-color: pink;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #1a73e8;
+    font-size: 36px;
+}
+
+h2 {
+    color: aquamarine;
+    font-size: 30px;
+}
+
+p {
+    color: #333333;
+    line-height: 1.6;
+    font-size: 18px;
+    /* k/c giữa các dòng */
+}
+
+img {
+    display: block;
+    border-radius: 12px;
+}
