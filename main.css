@@ -24,3 +24,11 @@ img {
     display: block;
     border-radius: 12px;
 }
+
+.content {
+    background-color: white;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 2px;
+    border-radius: 16px;
+}
