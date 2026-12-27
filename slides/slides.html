@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sổ Tay Slide Giải Phẫu Code — Bài 1 → Bài 6 (Pu)</title>
+    <link rel="stylesheet" href="slides.css">
+</head>
+
+<body>
+    <!-- Thanh số trang cố định bên phải (Lăn chuột hoặc bấm để chuyển Slide) -->
+    <nav class="side-nav" aria-label="Chuyển nhanh giữa các Slide">
+        <a href="#slide-1" class="nav-dot" title="Slide 1: Giải phẫu index.html (Bài 1–3)">01</a>
+        <a href="#slide-2" class="nav-dot" title="Slide 2: Giải phẫu main.css Phần 1 (Bài 4)">02</a>
+        <a href="#slide-3" class="nav-dot" title="Slide 3: Giải phẫu main.css Phần 2 (Bài 5–6)">03</a>
+    </nav>
+
+    <!-- Khung cuộn mượt từng Slide (100% thuần HTML/CSS - 0 dòng JS) -->
+    <main class="deck-scroller">
+
+        <!-- ===================================================================
+             SLIDE 01: GIẢI PHẪU TOÀN BỘ FILE index.html CỦA BẠN (BÀI 1 → BÀI 3)
+             =================================================================== -->
+        <section id="slide-1" class="slide-page">
+            <input type="radio" name="s1-inspect" id="s1-p1" class="inspect-radio" checked>
+            <input type="radio" name="s1-inspect" id="s1-p2" class="inspect-radio">
+            <input type="radio" name="s1-inspect" id="s1-p3" class="inspect-radio">
+            <input type="radio" name="s1-inspect" id="s1-p4" class="inspect-radio">
+            <input type="radio" name="s1-inspect" id="s1-p5" class="inspect-radio">
+
+            <div class="slide-shell">
+                <header class="slide-top">
+                    <div>
+                        <span class="pill-tag">SLIDE 01 / 03 • TỆP INDEX.HTML CỦA BẠN (BÀI 1 → BÀI 3 &amp; BÀI 5)</span>
+                        <h1>Giải phẫu toàn bộ khung HTML trang "My first page"</h1>
+                    </div>
+                    <p class="top-guide">👈 Bấm trực tiếp vào từng cụm code đóng khung bên trái để xem giải phẫu</p>
+                </header>
+
+                <div class="split-grid">
+                    <!-- CỘT TRÁI: NGUYÊN VĂN 29 DÒNG index.html CỦA BẠN -->
+                    <div class="code-pane">
+                        <div class="pane-bar">
+                            <span class="win-dot r"></span>
+                            <span class="win-dot y"></span>
+                            <span class="win-dot g"></span>
+                            <span class="file-title">index.html (Bài thật của Pu)</span>
+                            <span class="line-info">29 dòng • Bấm chọn cụm cần mổ xẻ</span>
+                        </div>
+
+                        <div class="code-scroll">
+                            <div class="code-line"><span class="ln">01</span><span class="c-muted">&lt;!DOCTYPE html&gt;</span></div>
+                            <div class="code-line"><span class="ln">02</span><span class="c-tag">&lt;html</span> <span class="c-attr">lang</span>=<span class="c-str">"en"</span><span class="c-tag">&gt;</span></div>
+
+                            <!-- Cụm ①: Phần <head> & nối main.css -->
+                            <label for="s1-p1" class="code-hotspot hs-1">
+                                <span class="code-line"><span class="ln">04</span><span class="c-tag">&lt;head&gt;</span></span>
+                                <span class="code-line"><span class="ln">05</span>    <span class="c-tag">&lt;meta</span> <span class="c-attr">charset</span>=<span class="c-str">"UTF-8"</span><span class="c-tag">&gt;</span></span>
+                                <span class="code-line"><span class="ln">06</span>    <span class="c-tag">&lt;meta</span> <span class="c-attr">name</span>=<span class="c-str">"viewport"</span> <span class="c-attr">content</span>=<span class="c-str">"width=device-width, initial-scale=1.0"</span><span class="c-tag">&gt;</span></span>
+                                <span class="code-line"><span class="ln">07</span>    <span class="c-tag">&lt;title&gt;</span>My first page<span class="c-tag">&lt;/title&gt;</span></span>
+                                <span class="code-line"><span class="ln">08</span>    <span class="c-tag">&lt;link</span> <span class="c-attr">rel</span>=<span class="c-str">"stylesheet"</span> <span class="c-attr">href</span>=<span class="c-str">"main.css"</span><span class="c-tag">&gt;</span></span>
+                                <span class="code-line"><span class="ln">09</span><span class="c-tag">&lt;/head&gt;</span></span>
+                            </label>
+
+                            <div class="code-line"><span class="ln">11</span><span class="c-tag">&lt;body&gt;</span></div>
+
+                            <!-- Cụm ②: Khung .content, tiêu đề & đoạn văn -->
+                            <label for="s1-p2" class="code-hotspot hs-2">
+                                <span class="code-line"><span class="ln">12</span>    <span class="c-tag">&lt;div</span> <span class="c-attr">class</span>=<span class="c-str">"content"</span><span class="c-tag">&gt;</span></span>
+                                <span class="code-line"><span class="ln">13</span>        <span class="c-tag">&lt;h1&gt;</span> Call me fuong or Pu <span class="c-tag">&lt;/h1&gt;</span></span>
+                                <span class="code-line"><span class="ln">14</span>        <span class="c-tag">&lt;h2&gt;</span> Introduce myself <span class="c-tag">&lt;/h2&gt;</span></span>
+                                <span class="code-line"><span class="ln">15</span>        <span class="c-tag">&lt;p&gt;</span> I am a <span class="c-tag">&lt;strong&gt;</span> business analyst intern<span class="c-tag">&lt;/strong&gt;</span>, but i fail at interview. <span class="c-tag">&lt;/p&gt;</span></span>
+                                <span class="code-line"><span class="ln">16</span>        <span class="c-tag">&lt;p&gt;</span> I learn <span class="c-tag">&lt;em&gt;</span> html/css <span class="c-tag">&lt;/em&gt;</span> because i want to build up establish <span class="c-tag">&lt;/p&gt;</span></span>
+                            </label>
+
+                            <!-- Cụm ③: Danh sách có thứ tự <ol> -->
+                            <label for="s1-p3" class="code-hotspot hs-3">
+                                <span class="code-line"><span class="ln">17</span>        <span class="c-tag">&lt;h2&gt;</span> my goals <span class="c-tag">&lt;/h2&gt;</span></span>
+                                <span class="code-line"><span class="ln">18</span>        <span class="c-tag">&lt;ol&gt;</span></span>
+                                <span class="code-line"><span class="ln">19</span>            <span class="c-tag">&lt;li&gt;</span>first aim: learn for fun<span class="c-tag">&lt;/li&gt;</span></span>
+                                <span class="code-line"><span class="ln">20</span>            <span class="c-tag">&lt;li&gt;</span>second aim: learn to make money<span class="c-tag">&lt;/li&gt;</span></span>
+                                <span class="code-line"><span class="ln">21</span>            <span class="c-tag">&lt;li&gt;</span>third aim: learn to explain for every one<span class="c-tag">&lt;/li&gt;</span></span>
+                                <span class="code-line"><span class="ln">22</span>        <span class="c-tag">&lt;/ol&gt;</span></span>
+                            </label>
+
+                            <div class="code-line"><span class="ln">23</span>        <span class="c-tag">&lt;h2&gt;</span>Link &amp; Image<span class="c-tag">&lt;/h2&gt;</span></div>
+
+                            <!-- Cụm ④: Thẻ link <a> gắn class="btn" -->
+                            <label for="s1-p4" class="code-hotspot hs-4">
+                                <span class="code-line"><span class="ln">24</span>        <span class="c-tag">&lt;a</span> <span class="c-attr">class</span>=<span class="c-str">"btn"</span> <span class="c-attr">href</span>=<span class="c-str">"https://github.com/thanhphuongk18?tab=repositories"</span> <span class="c-attr">target</span>=<span class="c-str">"_blank"</span><span class="c-tag">&gt;</span>My github<span class="c-tag">&lt;/a&gt;</span></span>
+                            </label>
+
+                            <!-- Cụm ⑤: Thẻ ảnh đơn <img> & đóng </div> -->
+                            <label for="s1-p5" class="code-hotspot hs-5">
+                                <span class="code-line"><span class="ln">25</span>        <span class="c-tag">&lt;img</span> <span class="c-attr">src</span>=<span class="c-str">"https://picsum.photos/300/200"</span> <span class="c-attr">alt</span>=<span class="c-str">"mieu ta anh"</span><span class="c-tag">&gt;</span></span>
+                                <span class="code-line"><span class="ln">26</span>    <span class="c-tag">&lt;/div&gt;</span></span>
+                            </label>
+
+                            <div class="code-line"><span class="ln">27</span><span class="c-tag">&lt;/body&gt;</span></div>
+                            <div class="code-line"><span class="ln">29</span><span class="c-tag">&lt;/html&gt;</span></div>
+                        </div>
+                    </div>
+
+                    <!-- CỘT PHẢI: PHÒNG GIẢI PHẪU CHI TIẾT -->
+                    <div class="inspector-pane">
+                        <div class="inspector-tabs">
+                            <span class="tabs-label">Đang mổ xẻ:</span>
+                            <label for="s1-p1" class="itab itab-1">&lt;head&gt; &amp; CSS</label>
+                            <label for="s1-p2" class="itab itab-2">div, h1, p</label>
+                            <label for="s1-p3" class="itab itab-3">&lt;ol&gt; &amp; &lt;li&gt;</label>
+                            <label for="s1-p4" class="itab itab-4">Link .btn</label>
+                            <label for="s1-p5" class="itab itab-5">Ảnh &lt;img&gt;</label>
+                        </div>
+
+                        <!-- Mổ xẻ ① -->
+                        <article class="detail-card dcard-1">
+                            <div class="detail-head">
+                                <span class="line-ref">DÒNG 04–09 • BÀI 1 &amp; BÀI 4</span>
+                                <h2>Phần cài đặt ngầm <code>&lt;head&gt;</code> &amp; Cầu nối <code>main.css</code></h2>
+                            </div>
+
+                            <div class="mini-anatomy">
+                                <div class="ma-row">
+                                    <div class="ma-item tone-yellow">
+                                        <span class="ma-code">charset="UTF-8"</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Bảng mã tiếng Việt</strong><br>Giúp chữ có dấu không bị lỗi</span>
+                                    </div>
+                                    <div class="ma-item tone-blue">
+                                        <span class="ma-code">&lt;title&gt;...&lt;/title&gt;</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Tên tab trình duyệt</strong><br>Hiện chữ <code>My first page</code></span>
+                                    </div>
+                                    <div class="ma-item tone-mint">
+                                        <span class="ma-code">href="main.css"</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Cầu nối CSS</strong><br>Gắn tệp <code>main.css</code> vào trang</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="explain-grid">
+                                <div class="info-box good">
+                                    <strong>💡 Bản chất của <code>&lt;head&gt;</code></strong>
+                                    <p>Mọi thứ bên trong <code>&lt;head&gt;</code> không hiện ra giữa trang web mà dùng để cấu hình ngầm cho trình duyệt chuẩn bị trước khi hiển thị phần <code>&lt;body&gt;</code>.</p>
+                                </div>
+                                <div class="info-box warn">
+                                    <strong>⚠️ Kỷ niệm lỗi Bài 4 cần nhớ</strong>
+                                    <p>Tên tệp trong <code>href="main.css"</code> phải trùng khớp 100% với tên tệp bạn tạo (lệch thành <code>style.css</code> là trang mất hết màu hồng và khung trắng ngay!).</p>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Mổ xẻ ② -->
+                        <article class="detail-card dcard-2">
+                            <div class="detail-head">
+                                <span class="line-ref">DÒNG 12–16 • BÀI 1, BÀI 2 &amp; BÀI 5</span>
+                                <h2>Khung <code>&lt;div class="content"&gt;</code>, Tiêu đề &amp; Đoạn văn</h2>
+                            </div>
+
+                            <div class="mini-anatomy">
+                                <div class="ma-row">
+                                    <div class="ma-item tone-pink">
+                                        <span class="ma-code">class="content"</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Nhãn tên riêng</strong><br>Để CSS gọi bằng <code>.content</code></span>
+                                    </div>
+                                    <div class="ma-item tone-yellow">
+                                        <span class="ma-code">&lt;h1&gt; / &lt;h2&gt;</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Cấp tiêu đề</strong><br><code>h1</code> to nhất, <code>h2</code> nhỏ hơn</span>
+                                    </div>
+                                    <div class="ma-item tone-mint">
+                                        <span class="ma-code">&lt;strong&gt; / &lt;em&gt;</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Nhấn mạnh từ</strong><br>In đậm &amp; in nghiêng ý chính</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="explain-grid">
+                                <div class="info-box good">
+                                    <strong>💡 Tại sao bạn viết 2 cặp thẻ <code>&lt;p&gt;</code> ở dòng 15 &amp; 16?</strong>
+                                    <p>HTML bỏ qua phím <code>Enter</code> và dấu cách thừa bên trong một thẻ <code>&lt;p&gt;</code>. Muốn tách rõ thành 2 đoạn văn bản riêng biệt thì bắt buộc dùng 2 cặp <code>&lt;p&gt;...&lt;/p&gt;</code> như bạn đã sửa chuẩn ở Bài 1!</p>
+                                </div>
+                                <div class="info-box warn">
+                                    <strong>⚠️ Lưu ý cặp thẻ đôi</strong>
+                                    <p>Thẻ <code>&lt;div class="content"&gt;</code> mở ở dòng 12 thì phải có thẻ đóng <code>&lt;/div&gt;</code> tương ứng ở dòng 26 để gói gọn hết nội dung vào thẻ trắng.</p>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Mổ xẻ ③ -->
+                        <article class="detail-card dcard-3">
+                            <div class="detail-head">
+                                <span class="line-ref">DÒNG 17–22 • BÀI 2 (DANH SÁCH CÓ THỨ TỰ)</span>
+                                <h2>Thẻ cha <code>&lt;ol&gt;</code> tự đánh số cho các thẻ con <code>&lt;li&gt;</code></h2>
+                            </div>
+
+                            <div class="mini-anatomy">
+                                <div class="ma-row">
+                                    <div class="ma-item tone-yellow">
+                                        <span class="ma-code">&lt;ol&gt; ... &lt;/ol&gt;</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Ordered List</strong><br>Danh sách tự đánh số 1, 2, 3</span>
+                                    </div>
+                                    <div class="ma-item tone-mint">
+                                        <span class="ma-code">&lt;li&gt; ... &lt;/li&gt;</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>List Item</strong><br>Mỗi mục tiêu là 1 thẻ <code>li</code></span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="explain-grid">
+                                <div class="info-box good">
+                                    <strong>💡 Phân biệt <code>&lt;ol&gt;</code> và <code>&lt;ul&gt;</code></strong>
+                                    <p><code>&lt;ol&gt;</code> dùng khi cần đánh số thứ tự <code>1. 2. 3.</code> như danh sách mục tiêu của bạn; còn <code>&lt;ul&gt;</code> dùng khi chỉ cần dấu chấm tròn đầu dòng.</p>
+                                </div>
+                                <div class="info-box preview-mini">
+                                    <strong>👀 Kết quả hiển thị thực tế</strong>
+                                    <ol class="sample-ul">
+                                        <li>first aim: learn for fun</li>
+                                        <li>second aim: learn to make money</li>
+                                        <li>third aim: learn to explain for every one</li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Mổ xẻ ④ -->
+                        <article class="detail-card dcard-4">
+                            <div class="detail-head">
+                                <span class="line-ref">DÒNG 24 • BÀI 3 &amp; BÀI 6 (LIÊN KẾT NÚT BẤM)</span>
+                                <h2>Giải phẫu dòng link <code>My github</code> đa thuộc tính</h2>
+                            </div>
+
+                            <div class="mini-anatomy">
+                                <div class="ma-row">
+                                    <div class="ma-item tone-pink">
+                                        <span class="ma-code">class="btn"</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Nhãn nút bấm</strong><br>Nối sang <code>.btn</code> bên CSS</span>
+                                    </div>
+                                    <div class="ma-item tone-mint">
+                                        <span class="ma-code">href="https://..."</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Đích GitHub</strong><br>Trang mở ra khi bấm</span>
+                                    </div>
+                                    <div class="ma-item tone-orange">
+                                        <span class="ma-code">target="_blank"</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Mở tab mới</strong><br>Không đóng mất trang này</span>
+                                    </div>
+                                    <div class="ma-item tone-blue">
+                                        <span class="ma-code">My github &lt;/a&gt;</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Chữ nút + Đóng</strong><br>Nội dung hiện lên nút</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="explain-grid">
+                                <div class="info-box good">
+                                    <strong>💡 Vị trí các thuộc tính</strong>
+                                    <p>Cả 3 thuộc tính <code>class</code>, <code>href</code>, <code>target</code> đều đặt gọn trong thẻ mở <code>&lt;a ...&gt;</code> và ngăn cách bằng dấu cách; thẻ đóng <code>&lt;/a&gt;</code> luôn đứng gọn ở cuối.</p>
+                                </div>
+                                <div class="info-box preview-mini">
+                                    <strong>👀 Kết quả nút của bạn:</strong>
+                                    <div><span class="sample-order-btn with-hover">My github</span></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Mổ xẻ ⑤ -->
+                        <article class="detail-card dcard-5">
+                            <div class="detail-head">
+                                <span class="line-ref">DÒNG 25–26 • BÀI 3 (THẺ ĐƠN HÌNH ẢNH)</span>
+                                <h2>Thẻ đơn <code>&lt;img&gt;</code> không có thẻ đóng</h2>
+                            </div>
+
+                            <div class="mini-anatomy">
+                                <div class="ma-row">
+                                    <div class="ma-item tone-yellow">
+                                        <span class="ma-code">&lt;img ... &gt;</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Thẻ đơn (Void Tag)</strong><br>Tuyệt đối không viết <code>&lt;/img&gt;</code></span>
+                                    </div>
+                                    <div class="ma-item tone-mint">
+                                        <span class="ma-code">src="https://picsum..."</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Nguồn ảnh (Source)</strong><br>Lấy ảnh ngẫu nhiên 300×200</span>
+                                    </div>
+                                    <div class="ma-item tone-orange">
+                                        <span class="ma-code">alt="mieu ta anh"</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Mô tả dự phòng</strong><br>Hiện ra nếu mạng lỗi không tải ảnh</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="explain-grid">
+                                <div class="info-box good">
+                                    <strong>💡 Tại sao <code>&lt;img&gt;</code> nằm ngay trên <code>&lt;/div&gt;</code>?</strong>
+                                    <p>Đặt bên trong <code>&lt;div class="content"&gt;...&lt;/div&gt;</code> giúp bức ảnh nằm gọn gàng trong khung thẻ trắng và tự động thừa hưởng lớp đệm <code>padding: 24px</code> của khung!</p>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             SLIDE 02: GIẢI PHẪU main.css PHẦN 1 (BÀI 4: MÀU SẮC, CHỮ & ẢNH)
+             =================================================================== -->
+        <section id="slide-2" class="slide-page">
+            <input type="radio" name="s2-inspect" id="s2-p1" class="inspect-radio" checked>
+            <input type="radio" name="s2-inspect" id="s2-p2" class="inspect-radio">
+            <input type="radio" name="s2-inspect" id="s2-p3" class="inspect-radio">
+            <input type="radio" name="s2-inspect" id="s2-p4" class="inspect-radio">
+
+            <div class="slide-shell">
+                <header class="slide-top">
+                    <div>
+                        <span class="pill-tag">SLIDE 02 / 03 • TỆP MAIN.CSS PHẦN 1 (BÀI 4)</span>
+                        <h1>Trang trí nền trang, Tiêu đề, Đoạn văn &amp; Hình ảnh</h1>
+                    </div>
+                    <p class="top-guide">👈 Bấm trực tiếp vào từng cụm code <code>main.css</code> bên trái để xem giải phẫu</p>
+                </header>
+
+                <div class="split-grid">
+                    <!-- CỘT TRÁI: DÒNG 01–25 CỦA main.css THẬT -->
+                    <div class="code-pane">
+                        <div class="pane-bar">
+                            <span class="win-dot r"></span>
+                            <span class="win-dot y"></span>
+                            <span class="win-dot g"></span>
+                            <span class="file-title">main.css (Dòng 01 → 25)</span>
+                            <span class="line-info">Trang trí theo tên thẻ HTML</span>
+                        </div>
+
+                        <div class="code-scroll">
+                            <!-- Cụm ① -->
+                            <label for="s2-p1" class="code-hotspot hs-1">
+                                <span class="code-line"><span class="ln">01</span><span class="c-sel">body</span> {</span>
+                                <span class="code-line"><span class="ln">02</span>    <span class="c-prop">background-color</span>: <span class="c-val">pink</span>;</span>
+                                <span class="code-line"><span class="ln">03</span>    <span class="c-prop">font-family</span>: <span class="c-val">Arial, sans-serif</span>;</span>
+                                <span class="code-line"><span class="ln">04</span>}</span>
+                            </label>
+
+                            <div class="code-line"><span class="ln">05</span></div>
+
+                            <!-- Cụm ② -->
+                            <label for="s2-p2" class="code-hotspot hs-2">
+                                <span class="code-line"><span class="ln">06</span><span class="c-sel">h1</span> {</span>
+                                <span class="code-line"><span class="ln">07</span>    <span class="c-prop">color</span>: <span class="c-val">#1a73e8</span>;</span>
+                                <span class="code-line"><span class="ln">08</span>    <span class="c-prop">font-size</span>: <span class="c-num">36px</span>;</span>
+                                <span class="code-line"><span class="ln">09</span>}</span>
+                                <span class="code-line"><span class="ln">11</span><span class="c-sel">h2</span> {</span>
+                                <span class="code-line"><span class="ln">12</span>    <span class="c-prop">color</span>: <span class="c-val">aquamarine</span>;</span>
+                                <span class="code-line"><span class="ln">13</span>    <span class="c-prop">font-size</span>: <span class="c-num">30px</span>;</span>
+                                <span class="code-line"><span class="ln">14</span>}</span>
+                            </label>
+
+                            <div class="code-line"><span class="ln">15</span></div>
+
+                            <!-- Cụm ③ -->
+                            <label for="s2-p3" class="code-hotspot hs-3">
+                                <span class="code-line"><span class="ln">16</span><span class="c-sel">p</span> {</span>
+                                <span class="code-line"><span class="ln">17</span>    <span class="c-prop">color</span>: <span class="c-val">#333333</span>;</span>
+                                <span class="code-line"><span class="ln">18</span>    <span class="c-prop">line-height</span>: <span class="c-num">1.6</span>;</span>
+                                <span class="code-line"><span class="ln">19</span>    <span class="c-prop">font-size</span>: <span class="c-num">18px</span>;</span>
+                                <span class="code-line"><span class="ln">20</span>}</span>
+                            </label>
+
+                            <div class="code-line"><span class="ln">21</span></div>
+
+                            <!-- Cụm ④ -->
+                            <label for="s2-p4" class="code-hotspot hs-4">
+                                <span class="code-line"><span class="ln">22</span><span class="c-sel">img</span> {</span>
+                                <span class="code-line"><span class="ln">23</span>    <span class="c-prop">display</span>: <span class="c-val">block</span>;</span>
+                                <span class="code-line"><span class="ln">24</span>    <span class="c-prop">border-radius</span>: <span class="c-num">12px</span>;</span>
+                                <span class="code-line"><span class="ln">25</span>}</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- CỘT PHẢI -->
+                    <div class="inspector-pane">
+                        <div class="inspector-tabs">
+                            <span class="tabs-label">Đang mổ xẻ:</span>
+                            <label for="s2-p1" class="itab itab-1">Toàn trang body</label>
+                            <label for="s2-p2" class="itab itab-2">Tiêu đề h1, h2</label>
+                            <label for="s2-p3" class="itab itab-3">Đoạn văn p</label>
+                            <label for="s2-p4" class="itab itab-4">Hình ảnh img</label>
+                        </div>
+
+                        <!-- Mổ xẻ ① -->
+                        <article class="detail-card dcard-1">
+                            <div class="detail-head">
+                                <span class="line-ref">DÒNG 01–04 • THIẾT LẬP CHUNG CHO CẢ TRANG</span>
+                                <h2>Bộ chọn thẻ <code>body</code> — Cài màu nền &amp; Phông chữ</h2>
+                            </div>
+
+                            <div class="mini-anatomy">
+                                <div class="ma-row">
+                                    <div class="ma-item tone-yellow">
+                                        <span class="ma-code">body</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Bộ chọn tên thẻ</strong><br>Không có dấu chấm <code>.</code></span>
+                                    </div>
+                                    <div class="ma-item tone-pink">
+                                        <span class="ma-code">background-color: pink;</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Màu nền toàn trang</strong><br>Phủ màu hồng phía sau</span>
+                                    </div>
+                                    <div class="ma-item tone-blue">
+                                        <span class="ma-code">Arial, sans-serif;</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Phông dự phòng</strong><br>Ưu tiên Arial, thiếu thì lấy phông không chân</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="explain-grid">
+                                <div class="info-box good">
+                                    <strong>💡 Tính kế thừa (Inheritance) siêu tiện</strong>
+                                    <p>Chỉ cần khai báo <code>font-family</code> 1 lần duy nhất ở <code>body</code>, toàn bộ thẻ con (<code>h1</code>, <code>h2</code>, <code>p</code>, <code>li</code>, <code>a</code>) đều tự động đổi sang phông Arial hết!</p>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Mổ xẻ ② -->
+                        <article class="detail-card dcard-2">
+                            <div class="detail-head">
+                                <span class="line-ref">DÒNG 06–14 • PHÂN CẤP CHỮ &amp; HỆ MÀU</span>
+                                <h2>Phối màu HEX (<code>#1a73e8</code>) &amp; Tên màu (<code>aquamarine</code>)</h2>
+                            </div>
+
+                            <div class="mini-anatomy">
+                                <div class="ma-row">
+                                    <div class="ma-item tone-blue">
+                                        <span class="ma-code">color: #1a73e8;</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Mã màu HEX</strong><br>Chính xác từng sắc độ xanh</span>
+                                    </div>
+                                    <div class="ma-item tone-mint">
+                                        <span class="ma-code">color: aquamarine;</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Tên màu tiếng Anh</strong><br>Nhanh, dễ nhớ khi mới học</span>
+                                    </div>
+                                    <div class="ma-item tone-pink">
+                                        <span class="ma-code">36px / 30px;</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Cỡ chữ phân cấp</strong><br><code>h1</code> lớn hơn <code>h2</code> tạo bố cục rõ</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="explain-grid">
+                                <div class="info-box warn">
+                                    <strong>⚠️ Nhớ quy tắc dấu chấm phẩy <code>;</code></strong>
+                                    <p>Mỗi dòng thuộc tính CSS đều phải khép lại bằng dấu <code>;</code> (ở Bài 5 bạn đã tự phát hiện và thêm dấu <code>;</code> sau <code>font-size: 30px;</code> rất chuẩn rồi đó!).</p>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Mổ xẻ ③ -->
+                        <article class="detail-card dcard-3">
+                            <div class="detail-head">
+                                <span class="line-ref">DÒNG 16–20 • TỐI ƯU KHẢ NĂNG ĐỌC ĐOẠN VĂN</span>
+                                <h2>Bộ ba giúp chữ <code>&lt;p&gt;</code> dễ đọc: <code>#333333</code>, <code>1.6</code>, <code>18px</code></h2>
+                            </div>
+
+                            <div class="mini-anatomy">
+                                <div class="ma-row">
+                                    <div class="ma-item tone-yellow">
+                                        <span class="ma-code">#333333</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Xám than đậm</strong><br>Đọc lâu đỡ mỏi mắt hơn đen tuyền</span>
+                                    </div>
+                                    <div class="ma-item tone-mint">
+                                        <span class="ma-code">line-height: 1.6;</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Khoảng cách dòng</strong><br>Cao gấp 1.6 lần cỡ chữ, không dính nhau</span>
+                                    </div>
+                                    <div class="ma-item tone-blue">
+                                        <span class="ma-code">font-size: 18px;</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Kích thước chữ</strong><br>Vừa mắt khi đọc trên laptop</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="explain-grid">
+                                <div class="info-box good">
+                                    <strong>💡 Tại sao <code>line-height: 1.6</code> không có chữ <code>px</code>?</strong>
+                                    <p>Viết số trơn <code>1.6</code> nghĩa là tỷ lệ nhân: nếu bạn đổi cỡ chữ <code>font-size</code> lên <code>20px</code> thì khoảng cách dòng tự nhân lên theo, không bị vỡ chữ!</p>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Mổ xẻ ④ -->
+                        <article class="detail-card dcard-4">
+                            <div class="detail-head">
+                                <span class="line-ref">DÒNG 22–25 • TÁCH DÒNG &amp; BO GÓC HÌNH ẢNH</span>
+                                <h2>Tại sao ảnh <code>img</code> cần <code>display: block</code>?</h2>
+                            </div>
+
+                            <div class="mini-anatomy">
+                                <div class="ma-row">
+                                    <div class="ma-item tone-yellow">
+                                        <span class="ma-code">display: block;</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Ép thành khối riêng</strong><br>Đẩy ảnh xuống hẳn dòng dưới nút</span>
+                                    </div>
+                                    <div class="ma-item tone-pink">
+                                        <span class="ma-code">border-radius: 12px;</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Bo tròn 4 góc ảnh</strong><br>Giúp ảnh mềm mại, hiện đại hơn</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="explain-grid">
+                                <div class="info-box warn">
+                                    <strong>⚠️ Nếu xóa <code>display: block;</code>?</strong>
+                                    <p>Thẻ <code>&lt;img&gt;</code> sẽ tự nhảy lên đứng dính ngang hàng ngay bên cạnh nút <code>My github</code> làm giao diện bị lệch hàng!</p>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             SLIDE 03: GIẢI PHẪU main.css PHẦN 2 (BÀI 5 & BÀI 6: .content, .btn)
+             =================================================================== -->
+        <section id="slide-3" class="slide-page">
+            <input type="radio" name="s3-inspect" id="s3-p1" class="inspect-radio" checked>
+            <input type="radio" name="s3-inspect" id="s3-p2" class="inspect-radio">
+            <input type="radio" name="s3-inspect" id="s3-p3" class="inspect-radio">
+            <input type="radio" name="s3-inspect" id="s3-p4" class="inspect-radio">
+
+            <div class="slide-shell">
+                <header class="slide-top">
+                    <div>
+                        <span class="pill-tag">SLIDE 03 / 03 • TỆP MAIN.CSS PHẦN 2 (BÀI 5 &amp; BÀI 6)</span>
+                        <h1>Khung thẻ <code>.content</code>, Nút bấm <code>.btn</code> &amp; Hiệu ứng <code>:hover</code></h1>
+                    </div>
+                    <p class="top-guide">👈 Bấm trực tiếp vào từng cụm code Bài 5 &amp; Bài 6 bên trái để xem giải phẫu</p>
+                </header>
+
+                <div class="split-grid">
+                    <!-- CỘT TRÁI: DÒNG 27–51 CỦA main.css THẬT -->
+                    <div class="code-pane">
+                        <div class="pane-bar">
+                            <span class="win-dot r"></span>
+                            <span class="win-dot y"></span>
+                            <span class="win-dot g"></span>
+                            <span class="file-title">main.css (Dòng 27 → 51)</span>
+                            <span class="line-info">Box Model • Nút bấm • :hover</span>
+                        </div>
+
+                        <div class="code-scroll">
+                            <!-- Cụm ① -->
+                            <label for="s3-p1" class="code-hotspot hs-1">
+                                <span class="code-line"><span class="ln">28</span><span class="c-sel">.content</span> {</span>
+                                <span class="code-line"><span class="ln">29</span>    <span class="c-prop">background-color</span>: <span class="c-val">white</span>;</span>
+                                <span class="code-line"><span class="ln">30</span>    <span class="c-prop">max-width</span>: <span class="c-num">600px</span>;</span>
+                                <span class="code-line"><span class="ln">31</span>    <span class="c-prop">margin</span>: <span class="c-num">40px</span> <span class="c-val">auto</span>;</span>
+                            </label>
+
+                            <!-- Cụm ② -->
+                            <label for="s3-p2" class="code-hotspot hs-2">
+                                <span class="code-line"><span class="ln">32</span>    <span class="c-prop">padding</span>: <span class="c-num">24px</span>;</span>
+                                <span class="code-line"><span class="ln">33</span>    <span class="c-prop">border-radius</span>: <span class="c-num">16px</span>;</span>
+                                <span class="code-line"><span class="ln">34</span>    <span class="c-prop">box-shadow</span>: <span class="c-num">0 8px 24px</span> <span class="c-val">rgba(0, 0, 0, 0.12)</span>;</span>
+                            </label>
+
+                            <div class="code-line"><span class="ln">35</span>}</div>
+                            <div class="code-line"><span class="ln">36</span></div>
+
+                            <!-- Cụm ③ -->
+                            <label for="s3-p3" class="code-hotspot hs-3">
+                                <span class="code-line"><span class="ln">38</span><span class="c-sel">.btn</span> {</span>
+                                <span class="code-line"><span class="ln">39</span>    <span class="c-prop">display</span>: <span class="c-val">inline-block</span>;</span>
+                                <span class="code-line"><span class="ln">40</span>    <span class="c-prop">background-color</span>: <span class="c-val">#1a73e8</span>;</span>
+                                <span class="code-line"><span class="ln">41</span>    <span class="c-prop">color</span>: <span class="c-val">aqua</span>;</span>
+                                <span class="code-line"><span class="ln">42</span>    <span class="c-prop">text-decoration</span>: <span class="c-val">none</span>;</span>
+                                <span class="code-line"><span class="ln">43</span>    <span class="c-prop">padding</span>: <span class="c-num">10px 18px</span>;</span>
+                                <span class="code-line"><span class="ln">44</span>    <span class="c-prop">border-radius</span>: <span class="c-num">8px</span>;</span>
+                                <span class="code-line"><span class="ln">45</span>    <span class="c-prop">margin-bottom</span>: <span class="c-num">16px</span>;</span>
+                                <span class="code-line"><span class="ln">46</span>}</span>
+                            </label>
+
+                            <div class="code-line"><span class="ln">47</span></div>
+
+                            <!-- Cụm ④ -->
+                            <label for="s3-p4" class="code-hotspot hs-4">
+                                <span class="code-line"><span class="ln">49</span><span class="c-sel">.btn</span><span class="c-pseudo">:hover</span> {</span>
+                                <span class="code-line"><span class="ln">50</span>    <span class="c-prop">background-color</span>: <span class="c-val">#0d47a1</span>;</span>
+                                <span class="code-line"><span class="ln">51</span>}</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- CỘT PHẢI -->
+                    <div class="inspector-pane">
+                        <div class="inspector-tabs">
+                            <span class="tabs-label">Đang mổ xẻ:</span>
+                            <label for="s3-p1" class="itab itab-1">Căn giữa .content</label>
+                            <label for="s3-p2" class="itab itab-2">Đệm &amp; Đổ bóng</label>
+                            <label for="s3-p3" class="itab itab-3">Nút bấm .btn</label>
+                            <label for="s3-p4" class="itab itab-4">.btn:hover</label>
+                        </div>
+
+                        <!-- Mổ xẻ ① -->
+                        <article class="detail-card dcard-1">
+                            <div class="detail-head">
+                                <span class="line-ref">DÒNG 28–31 • BÀI 5 (CÔNG THỨC CĂN GIỮA HỘP)</span>
+                                <h2>Gọi <code>.content</code> &amp; Đẩy khung trắng vào chính giữa trang</h2>
+                            </div>
+
+                            <div class="mini-anatomy">
+                                <div class="ma-row">
+                                    <div class="ma-item tone-yellow">
+                                        <span class="ma-code">.content</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Dấu chấm <code>.</code></strong><br>Gọi đúng <code>class="content"</code></span>
+                                    </div>
+                                    <div class="ma-item tone-blue">
+                                        <span class="ma-code">max-width: 600px;</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Chiều rộng tối đa</strong><br>Gọn gàng, không trải dài hết màn</span>
+                                    </div>
+                                    <div class="ma-item tone-mint">
+                                        <span class="ma-code">margin: 40px auto;</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Lề ngoài hộp</strong><br>Trên/dưới 40px • Trái/phải tự căn giữa</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="explain-grid">
+                                <div class="info-box good">
+                                    <strong>💡 Nhớ lại hình Paint bạn tự vẽ!</strong>
+                                    <p><code>margin</code> chính là khoảng trống màu cam <strong>bên ngoài đường viền hộp</strong> — đẩy khung trắng <code>.content</code> cách đều mép trái &amp; mép phải nền hồng.</p>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Mổ xẻ ② -->
+                        <article class="detail-card dcard-2">
+                            <div class="detail-head">
+                                <span class="line-ref">DÒNG 32–34 • BÀI 5 &amp; BÀI 6 (PADDING + BOX-SHADOW)</span>
+                                <h2>Đệm trong <code>24px</code> &amp; Đổ bóng 4 thông số cho <code>.content</code></h2>
+                            </div>
+
+                            <div class="mini-anatomy">
+                                <div class="ma-row">
+                                    <div class="ma-item tone-blue">
+                                        <span class="ma-code">0</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>1. Ngang X</strong><br>Thẳng tâm hộp</span>
+                                    </div>
+                                    <div class="ma-item tone-mint">
+                                        <span class="ma-code">8px</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>2. Dọc Y</strong><br>Đổ xuống 8px</span>
+                                    </div>
+                                    <div class="ma-item tone-orange">
+                                        <span class="ma-code">24px</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>3. Độ nhòe</strong><br>Tỏa bóng mềm</span>
+                                    </div>
+                                    <div class="ma-item tone-yellow">
+                                        <span class="ma-code">rgba(0,0,0,0.12)</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>4. Màu &amp; Mờ</strong><br>Đen trong suốt 12%</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="explain-grid">
+                                <div class="info-box good">
+                                    <strong>💡 Hai điểm nhấn của khung trắng</strong>
+                                    <p><code>padding: 24px</code> là lớp đệm <strong>bên trong viền</strong> đẩy chữ/ảnh thoáng ra khỏi mép trắng; còn <code>box-shadow</code> đặt đúng trong <code>.content</code> giúp cả tấm thẻ nổi hẳn lên khỏi nền hồng!</p>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Mổ xẻ ③ -->
+                        <article class="detail-card dcard-3">
+                            <div class="detail-head">
+                                <span class="line-ref">DÒNG 38–46 • BÀI 6 (BIẾN THẺ &lt;A&gt; THÀNH NÚT BẤM)</span>
+                                <h2>Bộ khung trang trí nút <code>.btn</code> (My github)</h2>
+                            </div>
+
+                            <div class="mini-anatomy">
+                                <div class="ma-row">
+                                    <div class="ma-item tone-yellow">
+                                        <span class="ma-code">inline-block</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Khối gọn vừa chữ</strong><br>Nhận đủ padding/margin</span>
+                                    </div>
+                                    <div class="ma-item tone-pink">
+                                        <span class="ma-code">text-decoration: none</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Bỏ gạch chân</strong><br>Xóa nét kẻ mặc định link</span>
+                                    </div>
+                                    <div class="ma-item tone-mint">
+                                        <span class="ma-code">padding: 10px 18px</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Dáng nút cân đối</strong><br>Dọc 10px • Ngang 18px</span>
+                                    </div>
+                                    <div class="ma-item tone-orange">
+                                        <span class="ma-code">margin-bottom: 16px</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Đẩy ảnh xuống</strong><br>Tách nút khỏi ảnh dưới</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="explain-grid">
+                                <div class="info-box good">
+                                    <strong>💡 Phối màu mang dấu ấn riêng của bạn</strong>
+                                    <p>Nền xanh dương <code>#1a73e8</code> đi cùng chữ <code>aqua</code> và bo góc <code>8px</code> tạo ra nút bấm rất nổi bật bên trong khung trắng!</p>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Mổ xẻ ④ -->
+                        <article class="detail-card dcard-4">
+                            <div class="detail-head">
+                                <span class="line-ref">DÒNG 49–51 • BÀI 6 (HIỆU ỨNG RÊ CHUỘT)</span>
+                                <h2>Trạng thái giả <code>.btn:hover</code></h2>
+                            </div>
+
+                            <div class="mini-anatomy">
+                                <div class="ma-row">
+                                    <div class="ma-item tone-yellow">
+                                        <span class="ma-code">.btn</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Class nút gốc</strong><br>Đối tượng đang theo dõi</span>
+                                    </div>
+                                    <div class="ma-item tone-pink">
+                                        <span class="ma-code">:hover</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Viết sát không cách</strong><br>Tự chạy khi chuột chạm vào</span>
+                                    </div>
+                                    <div class="ma-item tone-blue">
+                                        <span class="ma-code">#0d47a1;</span>
+                                        <span class="ma-arrow">↓</span>
+                                        <span class="ma-note"><strong>Màu xanh đậm hơn</strong><br>Chỉ ghi dòng cần đổi màu</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="explain-grid">
+                                <div class="info-box warn">
+                                    <strong>⚠️ Không cần viết lại padding hay bo góc!</strong>
+                                    <p>Bên trong <code>.btn:hover</code> chỉ cần ghi đúng thuộc tính muốn thay đổi (<code>background-color</code>); mọi thứ khác như chữ <code>aqua</code>, <code>padding</code>, <code>border-radius</code> đều tự giữ nguyên từ <code>.btn</code>.</p>
+                                </div>
+                                <div class="info-box preview-mini">
+                                    <strong>👀 Rê chuột thử đúng nút <code>My github</code> của bạn:</strong>
+                                    <div><span class="sample-order-btn with-hover">My github</span></div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+</body>
+
+</html>

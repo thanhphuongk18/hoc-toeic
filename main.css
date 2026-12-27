@@ -1,34 +1,51 @@
 body {
-    background-color: pink;
-    font-family: Arial, sans-serif;
+    background-color: pink; /* Đổi màu nền của toàn bộ trang web */
+    font-family: Arial, sans-serif; /* Chọn phông chữ không chân dễ đọc cho cả trang */
 }
 
 h1 {
-    color: #1a73e8;
-    font-size: 36px;
+    color: #1a73e8; /* Đổi màu chữ cho tiêu đề chính h1 */
+    font-size: 36px; /* Chỉnh kích thước chữ tiêu đề h1 */
 }
 
 h2 {
-    color: aquamarine;
-    font-size: 30px;
+    color: aquamarine; /* Đổi màu chữ cho các tiêu đề phụ h2 */
+    font-size: 30px; /* Chỉnh kích thước chữ tiêu đề h2 */
 }
 
 p {
-    color: #333333;
-    line-height: 1.6;
-    font-size: 18px;
-    /* k/c giữa các dòng */
+    color: #333333; /* Màu chữ xám đậm giúp đọc đoạn văn dịu mắt hơn đen tuyền */
+    line-height: 1.6; /* Khoảng cách độ thoáng giữa các dòng chữ trong đoạn văn */
+    font-size: 18px; /* Chỉnh cỡ chữ của đoạn văn */
 }
 
 img {
-    display: block;
-    border-radius: 12px;
+    display: block; /* Ép bức ảnh nằm riêng thành một khối độc lập trên dòng mới */
+    border-radius: 12px; /* Bo tròn 4 góc của bức ảnh cho mềm mại */
 }
 
+/* Trang trí khung thẻ trắng bao bọc nội dung (class="content") */
 .content {
-    background-color: white;
-    max-width: 600px;
-    margin: 40px auto;
-    padding: 2px;
-    border-radius: 16px;
+    background-color: white; /* Màu nền trắng cho khung chứa nội dung */
+    max-width: 600px; /* Giới hạn chiều rộng tối đa của khung là 600px */
+    margin: 40px auto; /* Lề ngoài: cách trên/dưới 40px, trái/phải tự chia đều (auto) để căn giữa khung */
+    padding: 24px; /* Đệm trong: đẩy chữ/ảnh bên trong lùi cách mép khung trắng 24px */
+    border-radius: 16px; /* Bo tròn 4 góc của khung trắng */
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); /* Đổ bóng mờ bên dưới để khung trắng nổi lên trên nền hồng */
+}
+
+/* Biến thẻ link <a> có class="btn" thành chiếc nút bấm */
+.btn {
+    display: inline-block; /* Giúp nút nhận đầy đủ padding/margin như hộp nhưng chỉ rộng vừa khít chữ */
+    background-color: #1a73e8; /* Màu nền của nút bấm ở trạng thái bình thường */
+    color: aqua; /* Màu chữ hiển thị trên nút bấm */
+    text-decoration: none; /* Xóa đường gạch chân mặc định của thẻ link <a> */
+    padding: 10px 18px; /* Làm nút dày lên: đệm trên/dưới 10px, đệm trái/phải 18px */
+    border-radius: 8px; /* Bo tròn nhẹ 4 góc nút bấm */
+    margin-bottom: 16px; /* Tạo khoảng trống bên dưới nút để đẩy bức ảnh lùi ra xa 16px */
+}
+
+/* Hiệu ứng tự động kích hoạt khi rê con trỏ chuột lên nút .btn */
+.btn:hover {
+    background-color: #0d47a1; /* Đổi nền nút sang màu xanh đậm hơn khi đưa chuột vào */
 }
